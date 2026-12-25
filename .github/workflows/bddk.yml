@@ -1,8 +1,11 @@
 name: BDDK takipteki alacaklar
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "7 14 * * 5"
+    - cron: "7 9 * * 6"
   push:
-    paths: [".github/workflows/bddk.yml", "bddk_kesif.py", "bddk.py"]
+    paths: [".github/workflows/bddk.yml", "bddk.py"]
 permissions:
   contents: write
 jobs:
@@ -15,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests certifi
-      - run: python bddk_kesif.py
+      - run: python bddk.py
       - name: Kaydet
         if: always()
         run: |
