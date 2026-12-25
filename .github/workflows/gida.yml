@@ -17,9 +17,26 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests pdfplumber openpyxl
-      - run: python gida.py
-      - name: Kaydet
-        if: always()
+      - run: timeout 600 python gida.py findik ulke emtia turkseker tim || true
+      - name: Kaydet 1
+        run: |
+          git config user.name "sgk-bot"
+          git config user.email "sgk-bot@users.noreply.github.com"
+          git add -A gida
+          git commit -m "Findik ve sekerleme verisi" || exit 0
+          git pull --rebase origin main
+          git push
+      - run: timeout 600 python gida.py ihbir || true
+      - name: Kaydet 2
+        run: |
+          git config user.name "sgk-bot"
+          git config user.email "sgk-bot@users.noreply.github.com"
+          git add -A gida
+          git commit -m "Findik ve sekerleme verisi" || exit 0
+          git pull --rebase origin main
+          git push
+      - run: timeout 1100 python gida.py comtrade || true
+      - name: Kaydet 3
         run: |
           git config user.name "sgk-bot"
           git config user.email "sgk-bot@users.noreply.github.com"

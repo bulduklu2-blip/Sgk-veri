@@ -76,25 +76,27 @@ def ihbir():
         e=f'{int(d[:4])-1}{d[4:]}'
         for dd,j,ky in((e,0,'gecen_yil_sutunu'),(d,1,'rapor')):
             if dd in V and V[dd].get('kaynak')=='rapor':continue
-            V[dd]={'donem':dd,'jelibon_ihbir_bin':g['jelibon'][-1][j] if g.get('jelibon') else '','seker_mamul_bin':g['seker'][0][j] if g.get('seker') else '','kakaolu_bin':g['kakao'][0][j] if g.get('kakao') else '','kaynak':ky}
-    yaz(o/'ihbir.csv',[V[k] for k in sorted(V)],['donem','jelibon_ihbir_bin','seker_mamul_bin','kakaolu_bin','kaynak']);return dur
+            V[dd]={'donem':dd,'jelibon_bin':max(q[j] for q in g['jelibon']) if g.get('jelibon') else '','seker_mamul_bin':g['seker'][0][j] if g.get('seker') else '','kakaolu_bin':g['kakao'][0][j] if g.get('kakao') else '','kaynak':ky}
+    yaz(o/'ihbir.csv',[V[k] for k in sorted(V)],['donem','jelibon_bin','seker_mamul_bin','kakaolu_bin','kaynak']);return dur
 def comtrade():
-    B=['donem','kod','kg','usd'];V={(r['donem'],r['kod']):r for r in oku(o/'comtrade.csv')};bugun=datetime.date.today();n=0
-    for y in range(2023,bugun.year+1):
-        for m in range(1,13):
-            d=f'{y}-{m:02d}'
-            if d>=bugun.strftime('%Y-%m'):break
-            for c in('170490','180690','080221','080222','200819'):
-                if (d,c) in V:continue
-                for _ in range(5):
-                    r=s.get(f'https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period={y}{m:02d}&cmdCode={c}&flowCode=X&partnerCode=0',timeout=60);time.sleep(1.3)
-                    if r.status_code==200:break
-                    time.sleep(3)
-                else:continue
-                q=[x for x in r.json().get('data',[]) if x.get('partner2Code')==0 and x.get('motCode')==0 and x.get('customsCode')=='C00']
-                n+=1
-                if q:V[(d,c)]={'donem':d,'kod':c,'kg':int(q[0]['netWgt'] or 0),'usd':int(q[0]['primaryValue'])}
-    yaz(o/'comtrade.csv',[V[k] for k in sorted(V)],B);return {'istek':n,'son':max(V)[0] if V else None}
+    B=['donem','kod','kg','usd'];V={(r['donem'],r['kod']):r for r in oku(o/'comtrade.csv')};bugun=datetime.date.today();n=0;t0=time.time();hata=[]
+    KOD=['170490','180690','080221','080222','200819']
+    A=[(y,m) for y in range(2023,bugun.year+1) for m in range(1,13) if f'{y}-{m:02d}'<bugun.strftime('%Y-%m')][::-1]
+    for y,m in A:
+        d=f'{y}-{m:02d}'
+        if all((d,c) in V for c in KOD):continue
+        if time.time()-t0>900:break
+        for _ in range(4):
+            try:r=s.get(f'https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period={y}{m:02d}&cmdCode={",".join(KOD)}&flowCode=X&partnerCode=0',timeout=40)
+            except Exception as e:hata.append(str(e)[:60]);continue
+            time.sleep(2);n+=1
+            if r.status_code==200:break
+            hata.append([d,r.status_code,r.text[:80]]);time.sleep(4)
+        else:continue
+        for x in r.json().get('data',[]):
+            if x.get('partner2Code')==0 and x.get('motCode')==0 and x.get('customsCode')=='C00':V[(d,x['cmdCode'])]={'donem':d,'kod':x['cmdCode'],'kg':int(x['netWgt'] or 0),'usd':int(x['primaryValue'])}
+        yaz(o/'comtrade.csv',[V[k] for k in sorted(V)],B)
+    return {'istek':n,'son':max(V)[0] if V else None,'hata':hata[:6]}
 def turkseker():
     f=o/'turkseker_duyuru.json';V=json.loads(f.read_text()) if f.exists() else {}
     t=s.get('https://www.turkseker.gov.tr/',timeout=60).text
@@ -117,5 +119,8 @@ def tim():
                 if a.startswith(p):
                     for i in range(son):V.setdefault(f'{y}-{i+1:02d}',{'donem':f'{y}-{i+1:02d}'})[k+'_bin']=round(float(x[i+1]),1)
     yaz(o/'tim.csv',[V[k] for k in sorted(V)],['donem','findik_bin','hububat_bin']);return max(V)
-for a,f in(('findik',findik),('ulke',ulke),('emtia',emtia),('ihbir',ihbir),('turkseker',turkseker),('tim',tim),('comtrade',comtrade)):
-    is_(a,f);(o/'durum.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf-8')
+import sys
+f0=o/'durum.json';eski=json.loads(f0.read_text(encoding='utf-8')) if f0.exists() else {}
+D={**eski,**D};FN=dict(findik=findik,ulke=ulke,emtia=emtia,turkseker=turkseker,tim=tim,ihbir=ihbir,comtrade=comtrade)
+for a in(sys.argv[1:] or FN):
+    t0=time.time();is_(a,FN[a]);D.setdefault('sure',{})[a]=round(time.time()-t0);f0.write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf-8')
