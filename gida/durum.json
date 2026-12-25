@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-25T21:39:29+00:00",
+ "calisma": "2026-12-25T22:09:56+00:00",
  "findik": {
   "son": "2026-11",
   "bulten_kumulatif": [
@@ -911,9 +911,16 @@
   "2026-12": 404
  },
  "turkseker": 3,
- "tim": "HATA Traceback (most recent call last):\n  File \"/home/runner/work/Sgk-veri/Sgk-veri/gida.py\", line 15, in is_\n    try:D[ad]=f()\n              ^^^\n  File \"/home/runner/work/Sgk-veri/Sgk-veri/gida.py\", line 118, in tim\n    for i in range(son):V.setdefault(f'{y}-{i+1:02d}',{'donem':f'{y}-{i+1:02d}'})[k+'_bin']=round(float(x[i+1]),1)\n                                                                                                        ~^^^^^\nIndexError: list index out of range\n",
+ "tim": "2026-11",
  "comtrade": {
   "istek": 220,
   "son": "2026-08"
+ },
+ "sure": {
+  "findik": 3,
+  "ulke": 1,
+  "emtia": 0,
+  "turkseker": 1,
+  "tim": 3
  }
 }
