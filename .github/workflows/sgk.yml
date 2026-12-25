@@ -1,0 +1,78 @@
+name: SGK bulten indir
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 8,20 * *"
+permissions:
+  contents: write
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - name: Indir
+        shell: python
+        run: |
+          import os, re, json, time, hashlib, datetime, pathlib
+          from playwright.sync_api import sync_playwright
+          URL = os.environ.get("SGK_URL", "https://www.sgk.gov.tr/Istatistik/Aylik/42919466-593f-4600-937d-1f95c9e252e6/")
+          AY = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"]
+          veri, tani = pathlib.Path("veri"), pathlib.Path("tani")
+          veri.mkdir(exist_ok=True); tani.mkdir(exist_ok=True)
+          log = []
+          def yaz(x): print(x, flush=True); log.append(str(x))
+          SEC = """([deger]) => { let n = 0; const d = s => s.trim().toLocaleLowerCase('tr');
+           for (const s of document.querySelectorAll('select')) { const o = [...s.options].find(o => d(o.text) === d(deger));
+            if (o) { s.value = o.value; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true}));
+             if (window.jQuery) window.jQuery(s).trigger('change'); n++; } } return n; }"""
+          bugun = datetime.date.today()
+          donemler = [(y, m) for y in range(2025, bugun.year + 1) for m in range(1, 13) if (y, m) < (bugun.year, bugun.month)]
+          inen, ozet = [], {}
+          for f in veri.iterdir(): ozet[hashlib.sha256(f.read_bytes()).hexdigest()] = f.name
+          with sync_playwright() as p:
+              b = p.chromium.launch(); c = b.new_context(locale="tr-TR", accept_downloads=True, viewport={"width":1280,"height":1600})
+              s = c.new_page()
+              try:
+                  r = s.goto(URL, wait_until="domcontentloaded", timeout=90000); yaz(f"sayfa HTTP {r.status if r else '-'}")
+                  s.wait_for_timeout(5000)
+                  t = s.get_by_text(re.compile(r"Sağlık İstatistikleri", re.I)); yaz(f"'Sağlık İstatistikleri' öğesi: {t.count()}")
+                  for i in range(t.count()):
+                      if t.nth(i).is_visible():
+                          try: t.nth(i).click(timeout=5000); s.wait_for_timeout(2000); break
+                          except Exception as e: yaz(f"sekme: {type(e).__name__}")
+                  (tani/"sayfa.html").write_text(s.content(), encoding="utf-8"); s.screenshot(path=str(tani/"sayfa.png"), full_page=True)
+                  yaz("seçenekler: " + json.dumps(s.evaluate("[...document.querySelectorAll('select')].map(s=>[s.id||s.name,[...s.options].slice(0,20).map(o=>o.text.trim())])"), ensure_ascii=False))
+                  hata = 0
+                  for y, m in donemler:
+                      ad = f"{y}-{m:02d}"
+                      if any(f.name.startswith(ad) for f in veri.iterdir()): continue
+                      ny = s.evaluate(SEC, [str(y)]); s.wait_for_timeout(1500); nm = s.evaluate(SEC, [AY[m-1]]); s.wait_for_timeout(1500)
+                      if not ny or not nm: yaz(f"{ad}: seçilemedi (yıl {ny}, ay {nm})"); hata += 1
+                      else:
+                          d = s.get_by_text(re.compile(r"dosyayı\s+indir", re.I)); g = [d.nth(i) for i in range(d.count()) if d.nth(i).is_visible()]
+                          if not g: yaz(f"{ad}: indirme düğmesi yok"); hata += 1
+                          for k, el in enumerate(g):
+                              try:
+                                  with s.expect_download(timeout=20000) as w: el.click()
+                                  x = w.value; yol = pathlib.Path(x.path()); h = hashlib.sha256(yol.read_bytes()).hexdigest()
+                                  if h in ozet: yaz(f"{ad}: {ozet[h]} ile aynı dosya, atlandı"); continue
+                                  uz = pathlib.Path(x.suggested_filename).suffix or ".bin"; son = f"{ad}-{k+1}{uz}"
+                                  x.save_as(str(veri/son)); ozet[h] = son; inen.append(son); yaz(f"{ad}: indi {x.suggested_filename}")
+                              except Exception as e: yaz(f"{ad}: {type(e).__name__}"); hata += 1
+                      time.sleep(2)
+                      if hata >= 6: yaz("çok hata, durduruldu"); break
+              except Exception as e: yaz(f"HATA {type(e).__name__}: {str(e)[:300]}")
+              b.close()
+          json.dump({"calisma": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "yeni": inen, "dosyalar": sorted(f.name for f in veri.iterdir()), "kayit": log}, open("durum.json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
+      - name: Kaydet
+        run: |
+          git config user.name "sgk-bot"
+          git config user.email "sgk-bot@users.noreply.github.com"
+          git add veri tani durum.json
+          git commit -m "SGK verisi" || exit 0
+          git push
