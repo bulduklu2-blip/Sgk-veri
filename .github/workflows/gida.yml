@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "23 6 4,9,16,24 * *"
   push:
-    paths: [".github/workflows/gida.yml", "gida.py"]
+    paths: [".github/workflows/gida.yml", "gida.py", "gida_panel.py"]
 permissions:
   contents: write
 jobs:
@@ -22,6 +22,7 @@ jobs:
         run: |
           git config user.name "sgk-bot"
           git config user.email "sgk-bot@users.noreply.github.com"
+          python gida_panel.py
           git add -A gida
           git commit -m "Findik ve sekerleme verisi" || exit 0
           git pull --rebase origin main
@@ -31,6 +32,7 @@ jobs:
         run: |
           git config user.name "sgk-bot"
           git config user.email "sgk-bot@users.noreply.github.com"
+          python gida_panel.py
           git add -A gida
           git commit -m "Findik ve sekerleme verisi" || exit 0
           git pull --rebase origin main
@@ -40,6 +42,7 @@ jobs:
         run: |
           git config user.name "sgk-bot"
           git config user.email "sgk-bot@users.noreply.github.com"
+          python gida_panel.py
           git add -A gida
           git commit -m "Findik ve sekerleme verisi" || exit 0
           git pull --rebase origin main
