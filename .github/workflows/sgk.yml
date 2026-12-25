@@ -1,6 +1,8 @@
 name: SGK bulten indir
 on:
   workflow_dispatch:
+  push:
+    paths: [".github/workflows/sgk.yml"]
   schedule:
     - cron: "23 5 8,20 * *"
 permissions:
