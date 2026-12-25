@@ -1,0 +1,12 @@
+{
+ "tik": 0,
+ "ag": [
+  [
+   "GET",
+   "https://www.bddk.org.tr/BultenHaftalik",
+   ""
+  ]
+ ],
+ "select": [],
+ "tablo": []
+}
