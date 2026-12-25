@@ -1,0 +1,66 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Katalog</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            font-family: Arial;
+        }
+
+        .top-bar {
+            height: 45px;
+            background: #046A38;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 15px;
+            color:#fff;
+        }
+
+        .top-bar a {
+            margin-left: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #000;
+            color:#fff;
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100vh - 45px);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>Dil:</span>
+        <a href="PdfViewer.aspx?lang=tr">TR</a>
+        <a href="PdfViewer.aspx?lang=en">EN</a>
+    </div>
+
+    <iframe id="pdfFrame"></iframe>
+
+    <script>
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            const lang = params.get('lang') || 'tr';
+
+            const pdfs = {
+                tr: 'https://www.turkseker.gov.tr/belgeler/urun_katalogu.pdf',
+                en: 'https://www.turkseker.gov.tr/belgeler/urun_katalogu_ENG.pdf'
+            };
+
+            document.getElementById('pdfFrame').src = pdfs[lang] || pdfs.tr;
+        })();
+    </script>
+
+</body>
+</html>

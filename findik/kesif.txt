@@ -1,0 +1,69 @@
+ihbir 200 643184 https://ihbir.org.tr/wp-content/uploads/2026-HUBUBAT-AYLIK-RAPOR-KASIM-AYI.pdf
+ts_2026_12_25_15_20_45_949 200 4268700 https://www.turkseker.gov.tr/data/ihaleler/Duyurular_ILAN_2026_12_25_15_20_45_949.pdf
+ts_2026_12_16_18_23_04_951 200 6027460 https://www.turkseker.gov.tr/data/ihaleler/Duyurular_ILAN_2026_12_16_18_23_04_951.pdf
+ts_2026_10_09_16_10_07_769 200 997224 https://www.turkseker.gov.tr/data/ihaleler/Duyurular_ILAN_2026_10_09_16_10_07_769.pdf
+tsv 200 1555 https://www.turkseker.gov.tr/PdfViewer.aspx?lang=tr
+ts 200 97045 https://www.turkseker.gov.tr/
+   ts ../site/assets/css/haber-manset.css?v=4.3
+   ts /data/ihaleler/Duyurular_ILAN_2026_12_14_15_13_49_764.pdf
+   ts /data/ihaleler/Duyurular_ILAN_2026_12_16_18_23_04_951.pdf
+   ts /data/ihaleler/Duyurular_ILAN_2026_12_25_15_20_45_949.pdf
+wb 200 56195 https://www.worldbank.org/en/research/commodity-markets
+wbx 200 588632 https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+tim 200 534085 https://tim.org.tr/tr/ihracat-rakamlari
+tim dosya 84
+  /files/downloads/rakamlar/2026/11/2026-11-sektorel-bazda-rakamlar.xlsx?v=1&l=89a119
+  /files/downloads/rakamlar/2026/10/2026-10-sektorel-bazda-rakamlar.xlsx?v=1&l=71fac9
+  /files/downloads/rakamlar/2026/9/2026-09-sektorel-bazda-rakamlar.xlsx?v=1&l=438bb3
+  /files/downloads/rakamlar/2020/2/2020-02-sektorel-bazda-rakamlar.xlsx?v=1&l=cc1f5a
+  /files/downloads/rakamlar/2020/1/2020-01-sektorel-bazda-rakamlar.xlsx?v=1&l=8c80f1
+  /files/downloads/rakamlar/2019/12/2019-12-sektorel-bazda-rakamlar.xlsx?v=1&l=e0711b
+timx 200 17997 https://tim.org.tr/files/downloads/rakamlar/2026/11/2026-11-sektorel-bazda-rakamlar.xlsx?v=1&l=89a119
+ct 1704 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1704&flowCode=X&partnerCode=0
+ct 170490 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=170490&flowCode=X&partnerCode=0
+ct 1806 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2023 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202301,202302,202303,202304,202305,202306,202307,202308,202309,202310,202311,202312&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1704 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1704&flowCode=X&partnerCode=0
+ct 170490 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=170490&flowCode=X&partnerCode=0
+ct 1806 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2024 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202401,202402,202403,202404,202405,202406,202407,202408,202409,202410,202411,202412&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1704 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1704&flowCode=X&partnerCode=0
+ct 170490 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=170490&flowCode=X&partnerCode=0
+ct 1806 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2025 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202501,202502,202503,202504,202505,202506,202507,202508,202509,202510,202511,202512&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1704 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1704&flowCode=X&partnerCode=0
+ct 1704 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1704&flowCode=X&partnerCode=0
+ct 170490 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=170490&flowCode=X&partnerCode=0
+ct 170490 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=170490&flowCode=X&partnerCode=0
+ct 1806 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1806&flowCode=X&partnerCode=0
+ct 1806 2026 400 69 https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=792&period=202601,202602,202603,202604,202605,202606,202607,202608,202609,202610,202611,202612&cmdCode=1806&flowCode=X&partnerCode=0
