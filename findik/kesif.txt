@@ -1,0 +1,114 @@
+ana 200 https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri.html text/html; charset=utf-8 30299
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | Karadeniz Fındık ve Mamulleri İhracatçıları Birliği
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda.html | Fındık Hakkında
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-genel-bilgiler.html | Genel Bilgiler
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-cesitleri.html | Fındık Çeşitleri
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-ve-saglik.html | Fındık ve Sağlık
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-yonetim-kurulu.html | Yönetim Kurulu
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-istigal-alanlari.html | İştigal Alanları
+   http://www.kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri.html | İstatistikler
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-1.html | Fındık İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   https://ticaret.gov.tr/data/5d2467fb13b87617fcd15ade/Ticaret%20Müşavirliklerimiz%20ve%20Ataşeliklerimiz.pdf | Ticaret Müşavirlikleri
+   http://www.kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | KARADENIZ FINDIK VE MAMULLERI IHRACATÇILARI BIRLIGI
+sezon 200 https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html text/html; charset=utf-8 30929
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | Karadeniz Fındık ve Mamulleri İhracatçıları Birliği
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda.html | Fındık Hakkında
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-genel-bilgiler.html | Genel Bilgiler
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-cesitleri.html | Fındık Çeşitleri
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-ve-saglik.html | Fındık ve Sağlık
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-yonetim-kurulu.html | Yönetim Kurulu
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-istigal-alanlari.html | İştigal Alanları
+   http://www.kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri.html | İstatistikler
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-1.html | Fındık İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   https://ticaret.gov.tr/data/5d2467fb13b87617fcd15ade/Ticaret%20Müşavirliklerimiz%20ve%20Ataşeliklerimiz.pdf | Ticaret Müşavirlikleri
+   https://kib.org.tr/files/downloads/sezonluk25-26.pdf | -Sezonlara Göre Aylık İhracat Rakamları
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   http://www.kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | KARADENIZ FINDIK VE MAMULLERI IHRACATÇILARI BIRLIGI
+bulten 200 https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html text/html; charset=utf-8 30813
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | Karadeniz Fındık ve Mamulleri İhracatçıları Birliği
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda.html | Fındık Hakkında
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-genel-bilgiler.html | Genel Bilgiler
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-cesitleri.html | Fındık Çeşitleri
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-ve-saglik.html | Fındık ve Sağlık
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-yonetim-kurulu.html | Yönetim Kurulu
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-istigal-alanlari.html | İştigal Alanları
+   http://www.kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri.html | İstatistikler
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-1.html | Fındık İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   https://ticaret.gov.tr/data/5d2467fb13b87617fcd15ade/Ticaret%20Müşavirliklerimiz%20ve%20Ataşeliklerimiz.pdf | Ticaret Müşavirlikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   http://www.kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | KARADENIZ FINDIK VE MAMULLERI IHRACATÇILARI BIRLIGI
+ulke 200 https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html text/html; charset=utf-8 37788
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | Karadeniz Fındık ve Mamulleri İhracatçıları Birliği
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda.html | Fındık Hakkında
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-genel-bilgiler.html | Genel Bilgiler
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-cesitleri.html | Fındık Çeşitleri
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-findik-hakkinda-findik-ve-saglik.html | Fındık ve Sağlık
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-yonetim-kurulu.html | Yönetim Kurulu
+   https://kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi-istigal-alanlari.html | İştigal Alanları
+   http://www.kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri.html | İstatistikler
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-1.html | Fındık İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   https://ticaret.gov.tr/data/5d2467fb13b87617fcd15ade/Ticaret%20Müşavirliklerimiz%20ve%20Ataşeliklerimiz.pdf | Ticaret Müşavirlikleri
+   https://kib.org.tr/files/downloads/ulke25-26.pdf | 2025-26 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/%C3%BClke-2025.pdf | 2025 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/24-25-ulkeler.pdf | 2024-25 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/2024-%C3%BClkeler.pdf | 2024 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/2023-24%20sezonu.pdf | 2023-24 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/2023-ulkeler.pdf | 2023 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/2022-23%20sezonu-ulkeler.pdf | 2022-23 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/2022-ulkeler.pdf | 2022 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/2021-22%20sezonu.pdf | 2021-22 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/Ulke-Ihracat.pdf | 2021 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/2020-21-sezonu.pdf | 2020-21 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/2020-ulkeler.pdf | 2020 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/2019-20%20sezonu-ulkeler.pdf | 2019-20 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/2019-ulkeler.pdf | 2019 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/20182019.pdf | 2018-19 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/2018-ulke.pdf | 2018 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/20172018.pdf | 2017-18 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/2017-ulkeler.pdf | 2017 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/20162017.pdf | 2016-17 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/ulke2016.pdf | 2016 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/20152016.pdf | 2015-16 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/ulke2015.pdf | 2015 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/findik-ihracati/20142015.pdf | 2014-15 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/findik-ihracati/2014.pdf | 2014 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/findik-ihracati/201314.pdf | 2013-14 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://www.kib.org.tr/files/downloads/findik-ihracati/2013.pdf.pdf | 2013 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/20122013.pdf | 2012-13 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2012.pdf | 2012 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/20112012.pdf | 
+   http://www.kib.org.tr/files/downloads/findik-ihracati/20112012.pdf | 2011-12 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2011.pdf | 2011 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/20102011.pdf | 2010-11 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   http://kib.org.tr/files/downloads/findik-ihracati/2010.pdf | 2010 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/20092010.pdf | 2009-10 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2009ulke.pdf | 2009 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/200809.pdf | 2008-09 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2008.pdf | 2008 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/200708.pdf | 2007-08 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2007ulke.pdf | 2007 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/20062007.pdf | 2006-07 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2006ulkeweb.pdf | 2006 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/ulkesezon.pdf | 2005-06 Sezonu Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/files/downloads/findik-ihracati/2005%20yili.pdf | 2005 Yılı Türkiye Fındık İhracatı (Ülkelere Göre)
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-ulkelere-gore-ihracat-istatistikleri-1.html | Ülkelere Göre İhracat İstatistikleri
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-aylik-bulten.html | Aylık Bülten
+   https://kib.org.tr/tr/ihracat-istatistikler-findik-istatistikleri-sezonlara-gore-aylik-ihracat-rakamlari.html | Sezonlara Göre Aylık İhracat Rakamları
+   http://www.kib.org.tr/tr/birlikler-findik-ve-mamulleri-ihracatcilari-birligi.html | KARADENIZ FINDIK VE MAMULLERI IHRACATÇILARI BIRLIGI
+fatsa 200 https://www.fatsatb.org.tr/docs/0_36507400_1780639979.pdf application/pdf 167427
