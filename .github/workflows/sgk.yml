@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install playwright && playwright install --with-deps chromium
+      - run: pip install playwright openpyxl && playwright install --with-deps chromium
       - name: Indir
         shell: python
         run: |
@@ -71,10 +71,14 @@ jobs:
               except Exception as e: yaz(f"HATA {type(e).__name__}: {str(e)[:300]}")
               b.close()
           json.dump({"calisma": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "yeni": inen, "dosyalar": sorted(f.name for f in veri.iterdir()), "kayit": log}, open("durum.json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
+      - name: Tablolari cikar
+        run: python cikar.py
+        continue-on-error: true
       - name: Kaydet
+        if: always()
         run: |
           git config user.name "sgk-bot"
           git config user.email "sgk-bot@users.noreply.github.com"
-          git add veri tani durum.json
+          git add -A veri tani durum.json sgk_aylik.csv sgk_tur.csv
           git commit -m "SGK verisi" || exit 0
           git push
