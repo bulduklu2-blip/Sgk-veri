@@ -55,7 +55,7 @@ def emtia():
         if m and m[1]>='2019':O.append({'donem':f'{m[1]}-{m[2]}',**{k:(x[H.index(v)] if isinstance(x[H.index(v)],(int,float)) else '') for k,v in K.items()}})
     yaz(o/'emtia.csv',O,['donem']+list(K));return O[-1]
 def ihbir():
-    V={r['donem']:r for r in oku(o/'ihbir.csv')};y=datetime.date.today().year
+    V={r['donem']:r for r in oku(o/'ihbir.csv') if 'jelibon_bin' in r};y=datetime.date.today().year
     A=['OCAK','SUBAT','MART','NISAN','MAYIS','HAZIRAN','TEMMUZ','AGUSTOS','EYLUL','EKIM','KASIM','ARALIK'];L={}
     for h in re.findall(r'href="([^"]+HUBUBAT-AYLIK-RAPOR-[^"]+\.pdf)"',s.get('https://ihbir.org.tr/',timeout=60).text):
         m=re.search(r'(20\d\d)-HUBUBAT-AYLIK-RAPOR-([A-Z]+)',h)
@@ -116,7 +116,7 @@ def tim():
         for x in openpyxl.load_workbook(io.BytesIO(s.get(urljoin('https://tim.org.tr/',h),timeout=60).content),data_only=True).worksheets[0].iter_rows(values_only=True):
             x=[c for c in x if c is not None];a=str(x[0]).strip() if x else ''
             for k,p in(('findik','Fındık'),('hububat','Hububat')):
-                if a.startswith(p):
+                if a.startswith(p) and len(x)>son:
                     for i in range(son):V.setdefault(f'{y}-{i+1:02d}',{'donem':f'{y}-{i+1:02d}'})[k+'_bin']=round(float(x[i+1]),1)
     yaz(o/'tim.csv',[V[k] for k in sorted(V)],['donem','findik_bin','hububat_bin']);return max(V)
 import sys
