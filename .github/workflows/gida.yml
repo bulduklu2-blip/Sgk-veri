@@ -1,27 +1,29 @@
-name: Findik ihracati
+name: Findik ve sekerleme verisi
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 6 4,9,16,24 * *"
   push:
-    paths: [".github/workflows/findik.yml", "findik*.py"]
+    paths: [".github/workflows/gida.yml", "gida.py"]
 permissions:
   contents: write
 jobs:
   indir:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests certifi pdfplumber openpyxl xlrd
-      - run: python findik_kesif.py
+      - run: pip install requests pdfplumber openpyxl
+      - run: python gida.py
       - name: Kaydet
         if: always()
         run: |
           git config user.name "sgk-bot"
           git config user.email "sgk-bot@users.noreply.github.com"
-          git add -A findik
-          git commit -m "Findik verisi" || exit 0
+          git add -A gida
+          git commit -m "Findik ve sekerleme verisi" || exit 0
           git pull --rebase origin main
           git push
