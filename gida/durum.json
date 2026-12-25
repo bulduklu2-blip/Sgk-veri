@@ -1,5 +1,5 @@
 {
- "calisma": "2026-12-25T22:12:12+00:00",
+ "calisma": "2026-12-25T22:15:31+00:00",
  "findik": {
   "son": "2026-11",
   "bulten_kumulatif": [
@@ -932,8 +932,8 @@
   "findik": 3,
   "ulke": 1,
   "emtia": 0,
-  "turkseker": 1,
-  "tim": 3,
+  "turkseker": 3,
+  "tim": 2,
   "ihbir": 123,
   "comtrade": 39
  }
