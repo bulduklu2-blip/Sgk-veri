@@ -12,6 +12,16 @@ AY=[f'{y}-{m:02d}' for y in range(2024,bugun.year+1) for m in range(1,13) if (y,
 AD='YKR Yapı Kredi Yatırım|IYM İş Yatırım|AKM Ak Yatırım|MLB Bank of America|TAC Tacirler Yatırım|FNY QNB Yatırım|ZRY Ziraat Yatırım|VKY Vakıf Yatırım|GRM Garanti Yatırım|DZY Deniz Yatırım|TBY TEB Yatırım|YAT Yatırım Finansman|TRA Tera Yatırım|ACP A1 Capital|AKB Akbank|TGB Garanti Bankası|SKY Şeker Yatırım|ATA Ata Yatırım|HLY Halk Yatırım|UNS Ünlü Menkul'
 AD+='|MDS Midas'
 AD={x[:3]:x[4:] for x in AD.split('|')}
+def al(u):
+    """Yavas siteler icin dort deneme."""
+    for n in range(4):
+        try:
+            r=requests.get(u,headers=UA,timeout=60)
+            if r.status_code<500:return r
+        except (requests.ConnectionError,requests.Timeout):
+            if n==3:raise
+        time.sleep(20*(n+1))
+    return r
 def oku(ad):
     f=O/(ad+'.csv')
     return [dict(r) for r in csv.DictReader(open(f,encoding='utf-8'))] if f.exists() else []
@@ -28,7 +38,7 @@ def borsa(ad,adres,tur):
     sat=oku(ad);var={r['ay'] for r in sat};yeni=[]
     for a in AY:
         if a<'2025-01' or a in var:continue
-        r=requests.get(adres(a),headers=UA,timeout=90)
+        r=al(adres(a))
         if r.status_code==404:continue
         r.raise_for_status();z=zipfile.ZipFile(io.BytesIO(r.content))
         w=openpyxl.load_workbook(io.BytesIO(z.read([n for n in z.namelist() if n.lower().endswith('.xlsx')][0])),data_only=True)
@@ -66,11 +76,12 @@ def faktoring():
     yaz('faktoring_kz',['ay','gelir_mn','gider_mn'],[V[k] for k in sorted(V)])
 def dhmi():
     K={x['ay']:{k:(float(v) if k=='yuk_ton' else int(v)) if k!='ay' else v for k,v in x.items()} for x in oku('dhmi_kumulatif')}
-    r=requests.get('https://dhmi.gov.tr/Sayfalar/istatistikler.aspx',headers=UA,timeout=90);r.raise_for_status()
+    r=al('https://dhmi.gov.tr/Sayfalar/istatistikler.aspx');r.raise_for_status()
     A=sorted({html.unescape(x) for x in re.findall(r'href="([^"]*/Istatislikler/Attachments/\d+/[^"]*\.xlsx)"',r.text)},key=lambda x:int(re.search(r'/(\d+)/',x)[1]))
     AYL='OCAK ŞUBAT MART NİSAN MAYIS HAZİRAN TEMMUZ AĞUSTOS EYLÜL EKİM KASIM ARALIK'.split()
+    if len(K)>12:A=A[-3:]  # gecmis dolu: yalniz son uc dosya
     for u in A:
-        b=requests.get(requests.compat.urljoin('https://dhmi.gov.tr/',u),headers=UA,timeout=90)
+        b=al(requests.compat.urljoin('https://dhmi.gov.tr/',u))
         if b.status_code!=200:continue
         w=openpyxl.load_workbook(io.BytesIO(b.content),data_only=True);S={}
         for ad,s in(('yolcu','YOLCU'),('yuk','YÜK')):
