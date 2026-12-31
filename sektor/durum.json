@@ -1,29 +1,11 @@
 {
- "calisma": "2026-12-31T21:39:58+00:00",
+ "calisma": "2026-12-31T21:41:52+00:00",
  "son": {
   "borsa_hisse": "2026-11",
   "borsa_viop": "2026-11",
   "faktoring_kz": "2026-10",
   "dhmi_kumulatif": "2026-11",
-  "dhmi_aylik": "2026-07"
+  "dhmi_aylik": "2026-11"
  },
- "hata": {
-  "dhmi_baslik": [
-   [
-    "https://dhmi.gov.tr/Lists/Istatislikler/Attachments/442/TÜMÜ.xlsx",
-    "YOLCU TRAFİĞİ (GELEN-GIDEN) HAVALIMANLARI  2025 AĞUSTOS SONU\n 2026 YILI AĞUSTOS SONU\n(KESIN OLMAYAN)  2026/2025 (%) İÇ HAT DIŞ HAT TOPLAM İÇ HAT DIŞ HAT TOPLAM ",
-    "YÜK TRAFİĞİ ( BAGAJ+KARGO+POSTA) (TON) HAVALIMANLARI  2025 AĞUSTOS SONU\n 2026 YILI AĞUSTOS SONU\n(KESIN OLMAYAN)  2026/2025 (%) İÇ HAT DIŞ HAT TOPLAM İÇ HAT DIŞ "
-   ],
-   [
-    "https://dhmi.gov.tr/Lists/Istatislikler/Attachments/443/TÜMÜ.xlsx",
-    "YOLCU TRAFİĞİ (GELEN-GIDEN) HAVALIMANLARI  2025 EYLÜL SONU\n 2026 YILI EYLÜL SONU\n(KESIN OLMAYAN)  2026/2025 (%) İÇ HAT DIŞ HAT TOPLAM İÇ HAT DIŞ HAT TOPLAM İÇ H",
-    "YÜK TRAFİĞİ ( BAGAJ+KARGO+POSTA) (TON) HAVALIMANLARI  2025 EYLÜL SONU\n 2026 YILI EYLÜL SONU\n(KESIN OLMAYAN)  2026/2025 (%) İÇ HAT DIŞ HAT TOPLAM İÇ HAT DIŞ HAT "
-   ],
-   [
-    "https://dhmi.gov.tr/Lists/Istatislikler/Attachments/444/TÜMÜ.xlsx",
-    "YOLCU TRAFİĞİ (GELEN-GIDEN) HAVALIMANLARI  2025 EKİM SONU\n 2026 YILI EKİM SONU\n(KESIN OLMAYAN)  2026/2025 (%) İÇ HAT DIŞ HAT TOPLAM İÇ HAT DIŞ HAT TOPLAM İÇ HAT",
-    "YÜK TRAFİĞİ ( BAGAJ+KARGO+POSTA) (TON) HAVALIMANLARI  2025 EKİM SONU\n 2026 YILI EKİM SONU\n(KESIN OLMAYAN)  2026/2025 (%) İÇ HAT DIŞ HAT TOPLAM İÇ HAT DIŞ HAT TO"
-   ]
-  ]
- }
+ "hata": {}
 }
