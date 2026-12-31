@@ -10,6 +10,7 @@ UA={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) Chrome/130 Safari/537.36'}
 bugun=datetime.date.today();durum={'calisma':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),'son':{},'hata':{}}
 AY=[f'{y}-{m:02d}' for y in range(2024,bugun.year+1) for m in range(1,13) if (y,m)<(bugun.year,bugun.month)]
 AD='YKR Yapı Kredi Yatırım|IYM İş Yatırım|AKM Ak Yatırım|MLB Bank of America|TAC Tacirler Yatırım|FNY QNB Yatırım|ZRY Ziraat Yatırım|VKY Vakıf Yatırım|GRM Garanti Yatırım|DZY Deniz Yatırım|TBY TEB Yatırım|YAT Yatırım Finansman|TRA Tera Yatırım|ACP A1 Capital|AKB Akbank|TGB Garanti Bankası|SKY Şeker Yatırım|ATA Ata Yatırım|HLY Halk Yatırım|UNS Ünlü Menkul'
+AD+='|MDS Midas'
 AD={x[:3]:x[4:] for x in AD.split('|')}
 def oku(ad):
     f=O/(ad+'.csv')
@@ -46,7 +47,7 @@ def borsa(ad,adres,tur):
         for k,n,h in sorted(u,key=lambda x:-x[2]):
             if h>0:yeni.append({'ay':a,'kod':k,'kurum':kisa(k,n),'hacim_mr':round(h/1e9,2),'pay':round(h/top*100,2)})
         time.sleep(.5)
-    yaz(ad,['ay','kod','kurum','hacim_mr','pay'],sorted(sat+yeni,key=lambda r:r['ay']))
+    yaz(ad,['ay','kod','kurum','hacim_mr','pay'],[{**r,'kurum':AD.get(r['kod'],r['kurum'])} for r in sorted(sat+yeni,key=lambda r:r['ay'])])
 def faktoring():
     s=requests.Session();s.verify=paket();s.headers.update(UA);u='https://www.bddk.org.tr/BultenAylikBdmk/tr/Gosterim/Faktoring'
     r=s.get(u,timeout=90);r.raise_for_status();tok=re.search(r'__RequestVerificationToken" type="hidden" value="([^"]+)',r.text)[1]
@@ -76,7 +77,7 @@ def dhmi():
             R=list(w[s].iter_rows(values_only=True));S[ad]=[x for x in R if str(x[0]).strip()=='TÜRKİYE GENELİ'][0]
             S[ad+'b']=' '.join(str(c) for q in R[:3] for c in q if c).upper()
         m=[re.findall(r'(20\d\d)\s+('+'|'.join(AYL)+')',S[x+'b']) for x in('yolcu','yuk')]
-        if m[0]!=m[1] or len(m[0])<2:durum['hata'].setdefault('dhmi_baslik',[]).append(u);continue
+        if m[0]!=m[1] or len(m[0])<2:durum['hata'].setdefault('dhmi_baslik',[]).append([u,S['yolcub'][:160],S['yukb'][:160]]);continue
         for i,(y,ay) in enumerate(m[0][:2]):
             a=f'{y}-{AYL.index(ay)+1:02d}';j=1+3*i
             K[a]={'ay':a,'ic_hat':int(S['yolcu'][j]),'dis_hat':int(S['yolcu'][j+1]),'yuk_ton':round(float(S['yuk'][j+2]),1)}
