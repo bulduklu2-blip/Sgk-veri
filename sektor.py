@@ -76,7 +76,7 @@ def dhmi():
         for ad,s in(('yolcu','YOLCU'),('yuk','YÜK')):
             R=list(w[s].iter_rows(values_only=True));S[ad]=[x for x in R if str(x[0]).strip()=='TÜRKİYE GENELİ'][0]
             S[ad+'b']=' '.join(str(c) for q in R[:3] for c in q if c).upper()
-        m=[re.findall(r'(20\d\d)\s+('+'|'.join(AYL)+')',S[x+'b']) for x in('yolcu','yuk')]
+        m=[re.findall(r'(20\d\d)(?:\s+YILI)?\s+('+'|'.join(AYL)+')',S[x+'b']) for x in('yolcu','yuk')]
         if m[0]!=m[1] or len(m[0])<2:durum['hata'].setdefault('dhmi_baslik',[]).append([u,S['yolcub'][:160],S['yukb'][:160]]);continue
         for i,(y,ay) in enumerate(m[0][:2]):
             a=f'{y}-{AYL.index(ay)+1:02d}';j=1+3*i
