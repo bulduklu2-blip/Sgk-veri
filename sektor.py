@@ -104,8 +104,9 @@ def eurocontrol():
     for u in ('States','Stakeholder_Traffic','Network_Traffic'):
         r=al(f'https://www.eurocontrol.int/Economics/Download/{u}.xlsx');D[u]=[r.status_code,len(r.content)]
         if r.content[:2]!=b'PK':continue
-        w=openpyxl.load_workbook(io.BytesIO(r.content),data_only=True)
+        w=openpyxl.load_workbook(io.BytesIO(r.content),data_only=True,read_only=True)
         for x in w.worksheets:
+            x.reset_dimensions()
             R=[[str(c)[:24] for c in q[:22]] for q in x.iter_rows(values_only=True)]
             m=[q for q in R if re.search(r'T[uü]rk|Pegasus|T.RKIYE|\bLT\b|THY|PGT',' '.join(q),re.I)]
             D[u].append([x.title,len(R),R[:2] if x.title!='Metadata' else R[:40],m[:3]+m[-3:],R[-1]])
