@@ -100,19 +100,31 @@ def dhmi():
         if o:F.append({'ay':x['ay'],'ic_hat':x['ic_hat']-o['ic_hat'],'dis_hat':x['dis_hat']-o['dis_hat'],'yuk_ton':round(x['yuk_ton']-o['yuk_ton'])})
     yaz('dhmi_aylik',['ay','ic_hat','dis_hat','yuk_ton'],F)
 def eurocontrol():
-    D={}
-    for u in ('States','Stakeholder_Traffic','Network_Traffic'):
-        r=al(f'https://www.eurocontrol.int/Economics/Download/{u}.xlsx');D[u]=[r.status_code,len(r.content)]
-        if r.content[:2]!=b'PK':continue
-        w=openpyxl.load_workbook(io.BytesIO(r.content),data_only=True,read_only=True)
-        for x in w.worksheets:
-            x.reset_dimensions()
-            R=[[str(c)[:24] for c in q[:22]] for q in x.iter_rows(values_only=True)]
-            m=[q for q in R if re.search(r'T[uü]rk|Pegasus|T.RKIYE|\bLT\b|THY|PGT',' '.join(q),re.I)]
-            D[u].append([x.title,len(R),R[:2] if x.title!='Metadata' else R[:40],m[:3]+m[-3:],R[-1]])
-    p=al('https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html').text
-    D['js']=[p[max(0,m.start()-250):m.start()+250] for m in re.finditer(r'tfc_ct_data\.json',p)][:2]
-    durum['eurocontrol_deneme']=D
+    # Gunluk ucus: Turkiye (States.xlsx) + THY ve Pegasus haftalik ortalamasi (Stakeholder_Traffic.xlsx)
+    def ac(u):
+        r=al(f'https://www.eurocontrol.int/Economics/Download/{u}.xlsx');r.raise_for_status()
+        return openpyxl.load_workbook(io.BytesIO(r.content),data_only=True,read_only=True)
+    def satir(w,s):
+        x=w[s];x.reset_dimensions();R=[q for q in x.iter_rows(values_only=True)];b=[str(c).strip() for c in R[0]]
+        return [dict(zip(b,q)) for q in R[1:]]
+    G={x['gun']:x for x in oku('ucus_gunluk')}
+    for q in satir(ac('States'),'Data'):
+        if q.get('Entity')!='Türkiye' or not q.get('Flights'):continue
+        g=q['Day'].strftime('%Y-%m-%d');y=q['% vs Previous Year (7-day Moving Average)']
+        G[g]={'gun':g,'ucus':int(q['Flights']),'gecen_yil':int(q['Flights Previous Year']),'ort7':round(float(q['Flights (7-day moving average)']),1),'yillik7':round(100*float(y),2)}
+    if not G:raise ValueError('Turkiye satiri yok')
+    L=[G[k] for k in sorted(G)];yaz('ucus_gunluk',['gun','ucus','gecen_yil','ort7','yillik7'],L)
+    # panel icin: her pazar gunu + son gun
+    yaz('ucus_hafta',['gun','ort7','yillik7'],[{k:x[k] for k in('gun','ort7','yillik7')} for i,x in enumerate(L) if i==len(L)-1 or datetime.date.fromisoformat(x['gun']).weekday()==6])
+    S={x['gun']:x for x in oku('ucus_sirket')};N={}
+    for q in satir(ac('Stakeholder_Traffic'),'AIRCRAFT_OPERATORS'):
+        for ad,k in(('Turkish Airlines Group','thy'),('Pegasus','pgs')):
+            for t in('WK','Y2D'):
+                if q.get(t+'_AO_GRP_NAME')==ad:
+                    N['gun']=q['WK_TO_DATE'].strftime('%Y-%m-%d')
+                    N[f'{k}_{"hafta" if t=="WK" else "yil"}']=round(q[t+'_DAILY_FLIGHT'],1);N[f'{k}_{"hafta" if t=="WK" else "yil"}_yillik']=round(100*q[t+'_DIF_PREV_YEAR_PERC'],2)
+    if 'thy_hafta' not in N or 'pgs_hafta' not in N:raise ValueError('THY/Pegasus satiri yok')
+    S[N['gun']]=N;yaz('ucus_sirket',['gun']+[f'{k}_{t}{y}' for k in('thy','pgs') for t in('hafta','yil') for y in('','_yillik')],[S[k] for k in sorted(S)])
 B='https://www.borsaistanbul.com/data/'
 for ad,f in (('borsa_hisse',lambda:borsa('borsa_hisse',lambda a:f"{B}hspuyeislemaylik/{a[:4]}/hspuyeislemaylik{a.replace('-','')}.zip",'hisse')),
              ('borsa_viop',lambda:borsa('borsa_viop',lambda a:f"{B}vadeli/viopaylikishac{a.replace('-','')}.zip",'viop')),
