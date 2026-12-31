@@ -30,7 +30,7 @@ def yaz(ad,bas,sat):
     if len(sat)<eski:raise RuntimeError(f'{ad}: satir azaldi {eski}->{len(sat)}, yazilmadi')
     with open(O/(ad+'.csv'),'w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,bas);w.writeheader();w.writerows(sat)
-    durum['son'][ad]=sat[-1]['ay'] if sat else None
+    durum['son'][ad]=sat[-1][bas[0]] if sat else None
 def kisa(kod,ad):
     if kod in AD:return AD[kod]
     return re.sub(r'\s+',' ',re.sub(r'\b(YATIRIM )?(MENKUL|KIYMETLER|DE[GĞ]ERLER|A\.?[SŞ]\.?)(?=\s|$)','',ad)).strip().title()
