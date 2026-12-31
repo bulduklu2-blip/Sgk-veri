@@ -99,10 +99,21 @@ def dhmi():
         y,m=int(x['ay'][:4]),int(x['ay'][5:]);o=K.get(f'{y}-{m-1:02d}') if m>1 else dict(ic_hat=0,dis_hat=0,yuk_ton=0)
         if o:F.append({'ay':x['ay'],'ic_hat':x['ic_hat']-o['ic_hat'],'dis_hat':x['dis_hat']-o['dis_hat'],'yuk_ton':round(x['yuk_ton']-o['yuk_ton'])})
     yaz('dhmi_aylik',['ay','ic_hat','dis_hat','yuk_ton'],F)
+def eurocontrol():
+    # ilk kurulum: kaynagin yapisini gosterir
+    D={}
+    p=al('https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html')
+    D['sayfa']=[p.status_code,len(p.text),sorted(set(re.findall(r'(?:src|href)="([^"]+\.(?:js|xlsx|csv|json)[^"]*)"',p.text)))[:30],re.findall(r'[^\s"\']{0,120}(?:\.xlsx|\.csv|\.json|gviz|spreadsheets)[^\s"\']{0,120}',p.text)[:20]]
+    for u in ('States_Traffic','Stakeholder_Traffic','Network_Traffic'):
+        r=al(f'https://www.eurocontrol.int/Economics/Download/{u}.xlsx');D[u]=[r.status_code,len(r.content)]
+        if r.content[:2]==b'PK':
+            w=openpyxl.load_workbook(io.BytesIO(r.content),read_only=True,data_only=True)
+            D[u].append({x.title:[x.max_row]+[[str(c)[:30] for c in q[:14]] for q in x.iter_rows(max_row=4,values_only=True)] for x in w.worksheets[:6]})
+    durum['eurocontrol_deneme']=D
 B='https://www.borsaistanbul.com/data/'
 for ad,f in (('borsa_hisse',lambda:borsa('borsa_hisse',lambda a:f"{B}hspuyeislemaylik/{a[:4]}/hspuyeislemaylik{a.replace('-','')}.zip",'hisse')),
              ('borsa_viop',lambda:borsa('borsa_viop',lambda a:f"{B}vadeli/viopaylikishac{a.replace('-','')}.zip",'viop')),
-             ('faktoring_kz',faktoring),('dhmi',dhmi)):
+             ('faktoring_kz',faktoring),('dhmi',dhmi),('eurocontrol',eurocontrol)):
     try:f()
     except Exception as e:durum['hata'][ad]=f'{type(e).__name__}: {str(e)[:300]}'
 (O/'durum.json').write_text(json.dumps(durum,ensure_ascii=False,indent=1),encoding='utf-8')
