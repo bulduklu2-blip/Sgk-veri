@@ -27,7 +27,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-01,TVM,Trive,41.24,0.71
 2025-01,ATA,Ata Yatırım,37.85,0.65
 2025-01,BLS,Bulls,35.92,0.62
-2025-01,MDS,Mi̇das,35.58,0.61
+2025-01,MDS,Midas,35.58,0.61
 2025-01,SKY,Şeker Yatırım,31.84,0.55
 2025-01,TRA,Tera Yatırım,31.37,0.54
 2025-01,ANC,Alnus,30.35,0.52
@@ -86,7 +86,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-02,UNS,Ünlü Menkul,54.52,1.04
 2025-02,HSY,Hsbc,50.59,0.97
 2025-02,MSA,Meksa,42.63,0.82
-2025-02,MDS,Mi̇das,41.79,0.8
+2025-02,MDS,Midas,41.79,0.8
 2025-02,TVM,Trive,41.77,0.8
 2025-02,TRA,Tera Yatırım,40.44,0.77
 2025-02,ATA,Ata Yatırım,33.3,0.64
@@ -142,7 +142,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-03,OMD,Osmanli,117.81,1.56
 2025-03,MRS,Marbaş,103.68,1.37
 2025-03,PHC,Phi̇lli̇pcapi̇tal,99.76,1.32
-2025-03,MDS,Mi̇das,81.37,1.08
+2025-03,MDS,Midas,81.37,1.08
 2025-03,GLB,Global,79.48,1.05
 2025-03,HSY,Hsbc,78.21,1.04
 2025-03,UNS,Ünlü Menkul,75.28,1.0
@@ -203,7 +203,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-04,OMD,Osmanli,91.55,1.6
 2025-04,MRS,Marbaş,88.94,1.56
 2025-04,PHC,Phi̇lli̇pcapi̇tal,85.76,1.5
-2025-04,MDS,Mi̇das,78.75,1.38
+2025-04,MDS,Midas,78.75,1.38
 2025-04,UNS,Ünlü Menkul,72.51,1.27
 2025-04,GLB,Global,56.92,1.0
 2025-04,BLS,Bulls,49.16,0.86
@@ -263,7 +263,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-05,YAT,Yatırım Finansman,98.36,1.73
 2025-05,OMD,Osmanli,94.59,1.67
 2025-05,PHC,Phi̇lli̇pcapi̇tal,87.37,1.54
-2025-05,MDS,Mi̇das,83.77,1.48
+2025-05,MDS,Midas,83.77,1.48
 2025-05,UNS,Ünlü Menkul,74.89,1.32
 2025-05,BLS,Bulls,71.29,1.26
 2025-05,GLB,Global,57.9,1.02
@@ -322,7 +322,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-06,OYA,Oyak,91.29,1.75
 2025-06,YAT,Yatırım Finansman,85.23,1.64
 2025-06,OMD,Osmanli,82.34,1.58
-2025-06,MDS,Mi̇das,81.4,1.56
+2025-06,MDS,Midas,81.4,1.56
 2025-06,UNS,Ünlü Menkul,73.65,1.41
 2025-06,PHC,Phi̇lli̇pcapi̇tal,67.14,1.29
 2025-06,TRA,Tera Yatırım,60.86,1.17
@@ -380,7 +380,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-07,TBY,TEB Yatırım,151.04,2.09
 2025-07,MRS,Marbaş,141.52,1.96
 2025-07,GDK,Gedi̇k,130.77,1.81
-2025-07,MDS,Mi̇das,127.63,1.77
+2025-07,MDS,Midas,127.63,1.77
 2025-07,OYA,Oyak,123.62,1.71
 2025-07,OMD,Osmanli,116.86,1.62
 2025-07,YAT,Yatırım Finansman,115.52,1.6
@@ -441,7 +441,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-08,TRA,Tera Yatırım,165.48,1.99
 2025-08,TBY,TEB Yatırım,156.47,1.88
 2025-08,GDK,Gedi̇k,146.66,1.76
-2025-08,MDS,Mi̇das,145.56,1.75
+2025-08,MDS,Midas,145.56,1.75
 2025-08,OYA,Oyak,128.66,1.54
 2025-08,OMD,Osmanli,127.72,1.53
 2025-08,YAT,Yatırım Finansman,119.16,1.43
@@ -499,7 +499,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-09,HLY,Halk Yatırım,197.91,2.01
 2025-09,TAC,Tacirler Yatırım,194.03,1.97
 2025-09,TBY,TEB Yatırım,180.24,1.83
-2025-09,MDS,Mi̇das,174.26,1.77
+2025-09,MDS,Midas,174.26,1.77
 2025-09,BLS,Bulls,148.18,1.51
 2025-09,YAT,Yatırım Finansman,147.93,1.5
 2025-09,GDK,Gedi̇k,142.74,1.45
@@ -555,7 +555,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-10,FNY,QNB Yatırım,292.77,3.32
 2025-10,GRM,Garanti Yatırım,286.91,3.25
 2025-10,ACP,A1 Capital,244.14,2.77
-2025-10,MDS,Mi̇das,191.8,2.17
+2025-10,MDS,Midas,191.8,2.17
 2025-10,COL,Colendi̇,189.19,2.14
 2025-10,TAC,Tacirler Yatırım,184.97,2.1
 2025-10,HLY,Halk Yatırım,179.05,2.03
@@ -619,7 +619,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-11,TRA,Tera Yatırım,197.57,2.41
 2025-11,TAC,Tacirler Yatırım,191.33,2.34
 2025-11,HLY,Halk Yatırım,171.74,2.1
-2025-11,MDS,Mi̇das,168.96,2.07
+2025-11,MDS,Midas,168.96,2.07
 2025-11,TBY,TEB Yatırım,155.26,1.9
 2025-11,COL,Colendi̇,148.15,1.81
 2025-11,MRS,Marbaş,138.72,1.7
@@ -679,7 +679,7 @@ ay,kod,kurum,hacim_mr,pay
 2025-12,FNY,QNB Yatırım,302.98,3.4
 2025-12,GRM,Garanti Yatırım,289.93,3.25
 2025-12,TAC,Tacirler Yatırım,211.69,2.37
-2025-12,MDS,Mi̇das,210.08,2.35
+2025-12,MDS,Midas,210.08,2.35
 2025-12,HLY,Halk Yatırım,200.36,2.25
 2025-12,TBY,TEB Yatırım,183.97,2.06
 2025-12,MRS,Marbaş,150.11,1.68
@@ -738,7 +738,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-01,VKY,Vakıf Yatırım,391.61,3.41
 2026-01,FNY,QNB Yatırım,383.67,3.34
 2026-01,ACP,A1 Capital,315.48,2.74
-2026-01,MDS,Mi̇das,309.18,2.69
+2026-01,MDS,Midas,309.18,2.69
 2026-01,TAC,Tacirler Yatırım,299.53,2.61
 2026-01,TBY,TEB Yatırım,263.16,2.29
 2026-01,HLY,Halk Yatırım,238.2,2.07
@@ -799,7 +799,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-02,ZRY,Ziraat Yatırım,378.7,3.18
 2026-02,VKY,Vakıf Yatırım,377.18,3.17
 2026-02,TAC,Tacirler Yatırım,328.48,2.76
-2026-02,MDS,Mi̇das,328.48,2.76
+2026-02,MDS,Midas,328.48,2.76
 2026-02,ACP,A1 Capital,285.0,2.39
 2026-02,TBY,TEB Yatırım,244.96,2.06
 2026-02,HLY,Halk Yatırım,229.85,1.93
@@ -857,7 +857,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-03,IYF,İnfo,330.44,3.48
 2026-03,DZY,Deniz Yatırım,321.86,3.39
 2026-03,GRM,Garanti Yatırım,312.47,3.29
-2026-03,MDS,Mi̇das,310.76,3.27
+2026-03,MDS,Midas,310.76,3.27
 2026-03,VKY,Vakıf Yatırım,286.35,3.01
 2026-03,ACP,A1 Capital,263.67,2.77
 2026-03,FNY,QNB Yatırım,259.28,2.73
@@ -916,7 +916,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-04,AKM,Ak Yatırım,910.68,7.71
 2026-04,DZY,Deniz Yatırım,460.82,3.9
 2026-04,ZRY,Ziraat Yatırım,428.3,3.63
-2026-04,MDS,Mi̇das,418.16,3.54
+2026-04,MDS,Midas,418.16,3.54
 2026-04,IYF,İnfo,414.28,3.51
 2026-04,GRM,Garanti Yatırım,410.75,3.48
 2026-04,TAC,Tacirler Yatırım,406.23,3.44
@@ -977,7 +977,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-05,IYM,İş Yatırım,959.84,9.87
 2026-05,AKM,Ak Yatırım,778.12,8.0
 2026-05,TAC,Tacirler Yatırım,410.2,4.22
-2026-05,MDS,Mi̇das,365.3,3.76
+2026-05,MDS,Midas,365.3,3.76
 2026-05,IYF,İnfo,357.59,3.68
 2026-05,DZY,Deniz Yatırım,354.85,3.65
 2026-05,ZRY,Ziraat Yatırım,315.28,3.24
@@ -1038,7 +1038,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-06,MLB,Bank of America,1536.84,13.11
 2026-06,IYM,İş Yatırım,1191.69,10.16
 2026-06,AKM,Ak Yatırım,962.62,8.21
-2026-06,MDS,Mi̇das,453.74,3.87
+2026-06,MDS,Midas,453.74,3.87
 2026-06,IYF,İnfo,422.74,3.6
 2026-06,TAC,Tacirler Yatırım,416.01,3.55
 2026-06,DZY,Deniz Yatırım,404.96,3.45
@@ -1101,7 +1101,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-07,IYM,İş Yatırım,1137.78,9.95
 2026-07,AKM,Ak Yatırım,915.24,8.0
 2026-07,TAC,Tacirler Yatırım,479.59,4.19
-2026-07,MDS,Mi̇das,419.47,3.67
+2026-07,MDS,Midas,419.47,3.67
 2026-07,FNY,QNB Yatırım,380.7,3.33
 2026-07,IYF,İnfo,367.92,3.22
 2026-07,DZY,Deniz Yatırım,331.46,2.9
@@ -1163,7 +1163,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-08,IYM,İş Yatırım,1109.33,9.24
 2026-08,AKM,Ak Yatırım,946.15,7.88
 2026-08,TRA,Tera Yatırım,510.29,4.25
-2026-08,MDS,Mi̇das,496.48,4.14
+2026-08,MDS,Midas,496.48,4.14
 2026-08,TAC,Tacirler Yatırım,458.37,3.82
 2026-08,IYF,İnfo,413.95,3.45
 2026-08,FNY,QNB Yatırım,396.54,3.3
@@ -1225,7 +1225,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-09,IYM,İş Yatırım,899.0,8.31
 2026-09,AKM,Ak Yatırım,770.02,7.12
 2026-09,TAC,Tacirler Yatırım,484.38,4.48
-2026-09,MDS,Mi̇das,413.56,3.82
+2026-09,MDS,Midas,413.56,3.82
 2026-09,ZRY,Ziraat Yatırım,402.84,3.73
 2026-09,FNY,QNB Yatırım,380.21,3.52
 2026-09,VKY,Vakıf Yatırım,320.61,2.96
@@ -1287,7 +1287,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-10,AKM,Ak Yatırım,525.69,8.65
 2026-10,IYM,İş Yatırım,520.81,8.57
 2026-10,TAC,Tacirler Yatırım,297.52,4.89
-2026-10,MDS,Mi̇das,262.08,4.31
+2026-10,MDS,Midas,262.08,4.31
 2026-10,FNY,QNB Yatırım,236.62,3.89
 2026-10,ZRY,Ziraat Yatırım,212.73,3.5
 2026-10,VKY,Vakıf Yatırım,205.35,3.38
@@ -1349,7 +1349,7 @@ ay,kod,kurum,hacim_mr,pay
 2026-11,AKM,Ak Yatırım,623.44,9.59
 2026-11,IYM,İş Yatırım,529.89,8.15
 2026-11,TAC,Tacirler Yatırım,366.86,5.64
-2026-11,MDS,Mi̇das,287.78,4.43
+2026-11,MDS,Midas,287.78,4.43
 2026-11,FNY,QNB Yatırım,243.3,3.74
 2026-11,ZRY,Ziraat Yatırım,222.5,3.42
 2026-11,VKY,Vakıf Yatırım,212.99,3.28
