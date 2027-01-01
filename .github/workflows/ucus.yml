@@ -1,0 +1,28 @@
+name: Gunluk ucus sayisi
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 11 * * *"
+  push:
+    paths: [".github/workflows/ucus.yml", "ucus_gun.py"]
+permissions:
+  contents: write
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests openpyxl
+      - run: python ucus_gun.py
+      - name: Kaydet
+        run: |
+          git config user.name "sgk-bot"
+          git config user.email "sgk-bot@users.noreply.github.com"
+          git add sektor/ucus_gunluk.csv
+          git commit -m "Gunluk ucus sayisi" || exit 0
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
