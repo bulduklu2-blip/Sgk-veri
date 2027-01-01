@@ -1,138 +1,138 @@
 {
  "1.0.1": {
   "ad": "Toplam Krediler (2+10)",
-  "son": 29841090.0
+  "son": 30109269.0
  },
  "1.0.2": {
   "ad": "Tüketici Kredileri ve Bireysel Kredi Kartları (3+7)",
-  "son": 7183667.0
+  "son": 7299052.0
  },
  "1.0.3": {
   "ad": "Tüketici Kredileri (4+5+6)",
-  "son": 3659360.0
+  "son": 3702070.0
  },
  "1.0.4": {
   "ad": "a) Konut",
-  "son": 873860.0
+  "son": 879141.0
  },
  "1.0.5": {
   "ad": "b) Taşıt",
-  "son": 43599.0
+  "son": 44128.0
  },
  "1.0.6": {
   "ad": "c) İhtiyaç",
-  "son": 2741900.0
+  "son": 2778800.0
  },
  "1.0.8": {
   "ad": "Bireysel Kredi Kartları (8+9)",
-  "son": 3524307.0
+  "son": 3596982.0
  },
  "1.0.9": {
   "ad": "a) Taksitli",
-  "son": 1351194.0
+  "son": 1376182.0
  },
  "1.0.10": {
   "ad": "b) Taksitsiz",
-  "son": 2173112.0
+  "son": 2220799.0
  },
  "1.0.12": {
   "ad": "Ticari ve Diğer Krediler",
-  "son": 22657423.0
+  "son": 22810216.0
  },
  "1.0.13": {
   "ad": "Taksitli Tic. Krd. ve Kurumsal Kredi Kartları (12+16) (Bilgi)",
-  "son": 5791680.0
+  "son": 5783210.0
  },
  "1.0.14": {
   "ad": "Taksitli Ticari Krediler (13+14+15) (Bilgi)",
-  "son": 4603898.0
+  "son": 4588449.0
  },
  "1.0.15": {
   "ad": "a) İşyeri",
-  "son": 45026.0
+  "son": 45435.0
  },
  "1.0.16": {
   "ad": "b) Taşıt",
-  "son": 411991.0
+  "son": 416233.0
  },
  "1.0.17": {
   "ad": "c) İhtiyaç",
-  "son": 4146879.0
+  "son": 4126780.0
  },
  "1.0.19": {
   "ad": "Kurumsal Kredi Kartları (17+18) (Bilgi)",
-  "son": 1187781.0
+  "son": 1194761.0
  },
  "1.0.20": {
   "ad": "a) Taksitli",
-  "son": 304494.0
+  "son": 313010.0
  },
  "1.0.21": {
   "ad": "b) Taksitsiz",
-  "son": 883286.0
+  "son": 881750.0
  },
  "1.0.11": {
   "ad": "KOBİ Kredileri (Bilgi)",
-  "son": 8139182.0
+  "son": 8193390.0
  },
  "1.0.22": {
   "ad": "Döv. Endeksli Krediler (Bilgi)",
-  "son": 516.0
+  "son": 509.0
  },
  "1.0.23": {
   "ad": "Kredili Mevduat Hesapları-Tüketici Kredileri (Bilgi)",
-  "son": 990006.0
+  "son": 1006279.0
  },
  "1.0.24": {
   "ad": "Kredili Mevduat Hesapları-Taksitli Ticari Krediler(Bilgi)",
-  "son": 356710.0
+  "son": 353296.0
  },
  "2.0.1": {
   "ad": "Takipteki Alacaklar (2+8)",
-  "son": 1068440.0
+  "son": 1071237.0
  },
  "2.0.9": {
   "ad": "Tüketici Kredileri ve Bireysel Kredi Kartları (3+7)",
-  "son": 435220.0
+  "son": 432183.0
  },
  "2.0.2": {
   "ad": "Tüketici Kredileri (4+5+6)",
-  "son": 204811.0
+  "son": 203895.0
  },
  "2.0.10": {
   "ad": "a) Konut",
-  "son": 1865.0
+  "son": 1871.0
  },
  "2.0.11": {
   "ad": "b) Taşıt",
-  "son": 600.0
+  "son": 602.0
  },
  "2.0.12": {
   "ad": "c) İhtiyaç",
-  "son": 202345.0
+  "son": 201421.0
  },
  "2.0.3": {
   "ad": "Bireysel Kredi Kartları",
-  "son": 230408.0
+  "son": 228288.0
  },
  "2.0.5": {
   "ad": "Ticari ve Diğer Krediler",
-  "son": 633220.0
+  "son": 639053.0
  },
  "2.0.6": {
   "ad": "Takipteki Alacaklar Özel Karşılığı (-)",
-  "son": 787676.0
+  "son": 798201.0
  },
  "2.0.7": {
   "ad": "Taksitli Ticari Krd. (Bilgi)",
-  "son": 204725.0
+  "son": 207481.0
  },
  "2.0.8": {
   "ad": "Kurumsal Kredi Kartları (Bilgi)",
-  "son": 43501.0
+  "son": 43899.0
  },
  "2.0.4": {
   "ad": "KOBİ Kredileri (Bilgi)",
-  "son": 379021.0
+  "son": 384071.0
  }
 }
