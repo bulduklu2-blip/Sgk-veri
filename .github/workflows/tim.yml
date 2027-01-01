@@ -1,0 +1,29 @@
+name: TIM sektorel ihracat
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 8 1-8,16 * *"
+  push:
+    paths: [".github/workflows/tim.yml", "tim.py"]
+permissions:
+  contents: write
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests openpyxl
+      - run: python tim.py
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "sgk-bot"
+          git config user.email "sgk-bot@users.noreply.github.com"
+          git add -A tim
+          git commit -m "TIM sektorel ihracat" || exit 0
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
