@@ -1,5 +1,5 @@
-son_calisma=2026-12-31T17:06:18Z
-kayitli_gun=730
-son_tarih=2026-12-31
+son_calisma=2027-01-01T08:18:29Z
+kayitli_gun=731
+son_tarih=2027-01-01
 hata_sayisi=0
 
