@@ -1,6 +1,7 @@
 """Sektor takip paneli icin resmi veriler. Cikti: sektor/*.csv ve sektor/durum.json
 - Borsa Istanbul: uye bazinda pay piyasasi ve VIOP islem hacmi, pazar payi (aylik zip)
 - BDDK: faktoring sektoru kar zarar tablosu (yil basindan beri toplam, milyon TL)
+- BDDK: bankacilik sektoru net kari (aylik)
 - DHMI: Turkiye geneli yolcu ve yuk (yil basindan beri toplam ve aydan aya fark)
 Bir kaynak calismazsa digerleri yine yazilir; eski satirlar silinmez."""
 import csv,datetime,html,io,json,pathlib,re,time,zipfile,requests,openpyxl
@@ -74,6 +75,30 @@ def faktoring():
         if g and f:V[a]={'ay':a,'gelir_mn':int(g),'gider_mn':int(abs(f[0]))}
         time.sleep(.5)
     yaz('faktoring_kz',['ay','gelir_mn','gider_mn'],[V[k] for k in sorted(V)])
+def banka_kar():
+    # BDDK aylik bulten, Kar Zarar tablosu, sektor: yil basindan beri toplam ve aydan aya fark (milyon TL)
+    s=requests.Session();s.verify=paket();s.headers.update({**UA,'X-Requested-With':'XMLHttpRequest'});u='https://www.bddk.org.tr/BultenAylik'
+    r=s.get(u,timeout=90);r.raise_for_status();tok=re.search(r'__RequestVerificationToken" type="hidden" value="([^"]+)',r.text)
+    V={x['ay']:x for x in oku('banka_kar')};son=sorted(V)[-3:]
+    for a in AY:
+        if a in V and a not in son:continue
+        y,m=int(a[:4]),int(a[5:]);p={'tabloNo':2,'yil':y,'ay':m,'paraBirimi':'TL','taraf[0]':10001}
+        if tok:p['__RequestVerificationToken']=tok[1]
+        t=s.post(u+'/tr/Home/BasitRaporGetir',data=p,timeout=90)
+        try:j=t.json()
+        except ValueError:raise RuntimeError(f'{a}: {t.status_code} {re.sub("<[^>]+>"," ",t.text)[:150]}')
+        v=j.get('Json') or {}
+        if f'{y}/{m}' not in str(v.get('caption')):
+            if a<AY[-1]:raise RuntimeError(f'{a}: donem uyusmuyor {str(j)[:150]}')
+            continue
+        k=[q['cell'] for q in v['data']['rows'] if any('DÖNEM NET KARI' in str(c) for c in q['cell'])]
+        if len(k)!=1:raise RuntimeError(f'{a}: net kar satiri {len(k)} tane')
+        V[a]={'ay':a,'kumulatif_mn':int(float(str(k[0][-1]).replace(',','.')))};time.sleep(.7)
+    L=[V[k] for k in sorted(V)]
+    for x in L:
+        o=f"{x['ay'][:5]}{int(x['ay'][5:])-1:02d}";b=0 if x['ay'][5:]=='01' else V.get(o,{}).get('kumulatif_mn')
+        x['aylik_mr']='' if b is None else round((int(x['kumulatif_mn'])-int(b))/1000,1)
+    yaz('banka_kar',['ay','kumulatif_mn','aylik_mr'],L)
 def dhmi():
     K={x['ay']:{k:(float(v) if k=='yuk_ton' else int(v)) if k!='ay' else v for k,v in x.items()} for x in oku('dhmi_kumulatif')}
     r=al('https://dhmi.gov.tr/Sayfalar/istatistikler.aspx');r.raise_for_status()
@@ -128,7 +153,7 @@ def eurocontrol():
 B='https://www.borsaistanbul.com/data/'
 for ad,f in (('borsa_hisse',lambda:borsa('borsa_hisse',lambda a:f"{B}hspuyeislemaylik/{a[:4]}/hspuyeislemaylik{a.replace('-','')}.zip",'hisse')),
              ('borsa_viop',lambda:borsa('borsa_viop',lambda a:f"{B}vadeli/viopaylikishac{a.replace('-','')}.zip",'viop')),
-             ('faktoring_kz',faktoring),('dhmi',dhmi),('eurocontrol',eurocontrol)):
+             ('faktoring_kz',faktoring),('banka_kar',banka_kar),('dhmi',dhmi),('eurocontrol',eurocontrol)):
     try:f()
     except Exception as e:durum['hata'][ad]=f'{type(e).__name__}: {str(e)[:300]}'
 (O/'durum.json').write_text(json.dumps(durum,ensure_ascii=False,indent=1),encoding='utf-8')
