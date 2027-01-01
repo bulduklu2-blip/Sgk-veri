@@ -1,5 +1,5 @@
 {
- "calisma": "2027-01-01T06:43:05+00:00",
+ "calisma": "2027-01-01T15:56:32+00:00",
  "son": {
   "borsa_hisse": "2026-11",
   "borsa_viop": "2026-11",
@@ -7,9 +7,9 @@
   "banka_kar": "2026-11",
   "dhmi_kumulatif": "2026-11",
   "dhmi_aylik": "2026-11",
-  "ucus_gunluk": "2026-12-30",
-  "ucus_hafta": "2026-12-30",
-  "ucus_sirket": "2026-12-30"
+  "ucus_gunluk": "2026-12-31",
+  "ucus_hafta": "2026-12-31",
+  "ucus_sirket": "2026-12-31"
  },
  "hata": {}
 }
