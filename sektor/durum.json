@@ -1,9 +1,10 @@
 {
- "calisma": "2026-12-31T21:55:59+00:00",
+ "calisma": "2027-01-01T06:43:05+00:00",
  "son": {
   "borsa_hisse": "2026-11",
   "borsa_viop": "2026-11",
   "faktoring_kz": "2026-10",
+  "banka_kar": "2026-11",
   "dhmi_kumulatif": "2026-11",
   "dhmi_aylik": "2026-11",
   "ucus_gunluk": "2026-12-30",
