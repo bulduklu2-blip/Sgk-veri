@@ -6,6 +6,7 @@ O=pathlib.Path('tim');O.mkdir(exist_ok=True);F=O/'sektor.csv'
 S=requests.Session();S.headers['User-Agent']='Mozilla/5.0 (X11; Linux x86_64) Chrome/130 Safari/537.36'
 D={'calisma':datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')}
 ILK=2021
+KISA={'Hububat, Bakliyat, Yağlı Tohumlar ve Mamulleri':'Hububat ve gıda','Yaş Meyve ve Sebze':'Yaş meyve sebze','Meyve Sebze Mamulleri':'Meyve sebze mamulü','Kuru Meyve ve Mamulleri':'Kuru meyve','Fındık ve Mamulleri':'Fındık','Zeytin ve Zeytinyağı':'Zeytin, zeytinyağı','Tütün':'Tütün','Süs Bitkileri ve Mamulleri':'Süs bitkileri','Su Ürünleri ve Hayvansal Mamuller':'Su ürünü, hayvansal','Mobilya, Kağıt ve Orman Ürünleri':'Mobilya, kağıt','Tekstil ve Hammaddeleri':'Tekstil','Deri ve Deri Mamulleri':'Deri','Halı':'Halı','Kimyevi Maddeler ve Mamulleri':'Kimya','Hazırgiyim ve Konfeksiyon':'Hazır giyim','Otomotiv Endüstrisi':'Otomotiv','Gemi, Yat ve Hizmetleri':'Gemi, yat','Elektrik ve Elektronik':'Elektrik-elektronik','Makine ve Aksamları':'Makine','Demir ve Demir Dışı Metaller':'Demir dışı metal','Çelik':'Çelik','Çimento Cam Seramik ve Toprak Ürünleri':'Çimento, cam','Mücevher':'Mücevher','Savunma ve Havacılık Sanayii':'Savunma, havacılık','İklimlendirme Sanayii':'İklimlendirme','Madencilik Ürünleri':'Madencilik','. TOPLAM':'Toplam'}
 def sayi(c):
     if isinstance(c,bool) or c is None:return None
     if isinstance(c,(int,float)):return float(c)
@@ -37,6 +38,10 @@ try:
     V={**eski,**V}
     with open(F,'w',newline='',encoding='utf-8') as f:
         w=csv.writer(f);w.writerow(['ay','satir','bin_usd']);w.writerows([a,s,k] for (a,s),k in sorted(V.items()))
+    with open(O/'panel.csv','w',newline='',encoding='utf-8') as f:
+        w=csv.writer(f);w.writerow(['ay','sektor','mn_usd']);w.writerows([a,KISA[t],round(k/1000,1)] for (a,t),k in sorted(V.items()) if t in KISA)
+    sonay=max(a for a,_ in V);D['eslesmeyen']=[t for (a,t) in V if a==sonay and t not in KISA and not t.startswith('.')]
+    D['toplam_farki']=round(sum(k for (a,t),k in V.items() if a==sonay and not t.startswith('.'))-V[(sonay,'. TOPLAM')],1)
     D['son']=max(a for a,_ in V);D['hata']=''
 except Exception:
     D['hata']=traceback.format_exc()[-800:]
